@@ -51,7 +51,7 @@ WHERE Country.Name IN ('Indonesia', 'Malaysia');
 ```
 
 ### Point E
-*e)	Munculkan gedung  yang terdapat di negara Indonesia dan Malaysia serta mempunyai tinggi lebih dari 40 lantai dan output dari query tersebut.*
+*Munculkan gedung  yang terdapat di negara Indonesia dan Malaysia serta mempunyai tinggi lebih dari 40 lantai dan output dari query tersebut.*
 ```sql
 SELECT 
     Building.Name AS BuildingName, 
